@@ -1,0 +1,15 @@
+C:\Users\victo\Desktop\proyectout2\bin\Debug\net6.0\proyectout2.exe
+C:\Users\victo\Desktop\proyectout2\bin\Debug\net6.0\proyectout2.deps.json
+C:\Users\victo\Desktop\proyectout2\bin\Debug\net6.0\proyectout2.runtimeconfig.json
+C:\Users\victo\Desktop\proyectout2\bin\Debug\net6.0\proyectout2.dll
+C:\Users\victo\Desktop\proyectout2\bin\Debug\net6.0\proyectout2.pdb
+C:\Users\victo\Desktop\proyectout2\obj\Debug\net6.0\proyectout2.csproj.AssemblyReference.cache
+C:\Users\victo\Desktop\proyectout2\obj\Debug\net6.0\proyectout2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\Desktop\proyectout2\obj\Debug\net6.0\proyectout2.AssemblyInfoInputs.cache
+C:\Users\victo\Desktop\proyectout2\obj\Debug\net6.0\proyectout2.AssemblyInfo.cs
+C:\Users\victo\Desktop\proyectout2\obj\Debug\net6.0\proyectout2.csproj.CoreCompileInputs.cache
+C:\Users\victo\Desktop\proyectout2\obj\Debug\net6.0\proyectout2.dll
+C:\Users\victo\Desktop\proyectout2\obj\Debug\net6.0\refint\proyectout2.dll
+C:\Users\victo\Desktop\proyectout2\obj\Debug\net6.0\proyectout2.pdb
+C:\Users\victo\Desktop\proyectout2\obj\Debug\net6.0\proyectout2.genruntimeconfig.cache
+C:\Users\victo\Desktop\proyectout2\obj\Debug\net6.0\ref\proyectout2.dll
